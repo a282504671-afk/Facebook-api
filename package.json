@@ -1,0 +1,6 @@
+{
+    "private":  true,
+    "description":  "Facebook dedicated parser API built on the bili-parse-v2 foundation",
+    "name":  "Facebook-api",
+    "version":  "1.0.0"
+}
